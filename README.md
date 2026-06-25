@@ -1,5 +1,7 @@
 # codex-skill-local
 
+[简体中文](./README.zh-CN.md) | English
+
 `codex-skill-local` is a small CLI for managing Codex skills per project.
 It keeps optional skills out of your global Codex home and lets each repository
 enable only the skills it actually needs.
